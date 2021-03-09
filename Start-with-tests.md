@@ -1,7 +1,7 @@
 Tests are always important, but especially so when we're writing code intended to make changes in bulk. With great power comes great responsibility! 
 For this reason, Astra provides a testing framework for its operations.
 
-To use this framework, add `astra-core` as a `test-jar` maven dependency:
+To use the testing framework, add `astra-core` as a `test-jar` maven dependency:
 
 ```xml
     <dependency>
@@ -13,7 +13,9 @@ To use this framework, add `astra-core` as a `test-jar` maven dependency:
     </dependency>
 ```
 
-The first thing to do is to figure out **what** you want to change, and **how** you want to change it. The best way to express that is to write out some examples, in actual Java files. For example, if we want to refactor all uses of type `A` to type `B`, we might write this as an example of how a java file might look before our refactor:
+***
+
+The first thing to do is to figure out what you want to change, and how you want to change it. The best way to express that is to write out some before and after examples, as _actual Java files_. For example, if we want to refactor all uses of type `A` to type `B`, we might write this as an example of how a java file might look **before** our refactor:
 
 ```java
 import org.alfasoftware.astra.exampleTypes.A;
@@ -23,7 +25,7 @@ public class TypeReferenceExample {
 }
 ```
 
-We write this class, and save it as `TypeReferenceExample.java`. Then, we move on to how we want it to look **after** we refactor it. We write the following class:
+We name this `TypeReferenceExample.java`. Then, we move on to how we want it to look **after** we refactor it. We write the following class:
 
 ```java
 import org.alfasoftware.astra.exampleTypes.B;
