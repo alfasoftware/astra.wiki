@@ -1,8 +1,8 @@
-# Contents
+# Overview
 * [Home][home]
 * [Start with tests][startwithtests]
-* Refactors
-    * [Type reference refactor][typereference]
+## Refactors
+* [Type reference refactor][typereference]
 
 [home]: https://github.com/alfasoftware/astra/wiki/Home
 [startwithtests]: https://github.com/alfasoftware/astra/wiki/Start-with-tests
