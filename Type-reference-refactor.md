@@ -27,7 +27,7 @@ public class ExampleAfter {
   </tr>
 </table>
 
-We can write a simple `TypeReferenceRefactor` to achieve that, shown here, bundled into a `UseCase`:
+We can write a simple `TypeReferenceRefactor` to achieve that. All it needs is the fully qualified names of the type we want to refactor and the name we want to swap it to, shown here bundled into a `UseCase`:
 
 ```java
 public class AtoBUseCase implements UseCase {
