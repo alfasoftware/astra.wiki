@@ -55,3 +55,5 @@ public class TestTypeReferenceRefactor extends AbstractRefactorTest {
   }
 }
 ```
+
+For details on how to write the refactor itself, please see [Type reference refactor](https://github.com/alfasoftware/astra/wiki/Type-reference-refactor).
