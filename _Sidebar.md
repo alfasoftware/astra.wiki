@@ -1,6 +1,6 @@
 # Overview
 * [Home][home]
-* [Start with tests][startwithtests]
+* [Start with tests!][startwithtests]
 ## Refactors
 * [Type reference refactor][typereference]
 ## About Astra
@@ -8,7 +8,7 @@
 * [Making large scale changes][makinglargescalechanges]
 
 [home]: https://github.com/alfasoftware/astra/wiki/Home
-[startwithtests]: https://github.com/alfasoftware/astra/wiki/Start-with-tests
+[startwithtests]: https://github.com/alfasoftware/astra/wiki/Start-with-tests!
 [typereference]: https://github.com/alfasoftware/astra/wiki/Type-reference-refactor
 [howitworks]: https://github.com/alfasoftware/astra/wiki/How-does-Astra-work%3F
 [makinglargescalechanges]: https://github.com/alfasoftware/astra/wiki/Making-large-scale-changes
