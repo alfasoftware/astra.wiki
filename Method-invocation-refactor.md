@@ -87,7 +87,7 @@ MethodInvocationRefactor
 
 Here, we want to update the name of the method invocation. There are other options we could specify using `Changes`, including changing the type that we invoke on. That would be useful if we wanted to invoke a different static method, for example - and would handle things like updating the static import in our file.
 
-## Writing the Astra `UseCase`
+## Writing the `UseCase`
 The inputs to `AstraCore` are bundled up in a `UseCase`. This contains:
 
 * A set of `ASTOperations` - visitors for `ASTNodes` which specify analysis or refactoring tasks,
@@ -126,7 +126,7 @@ Here, we also supply the classpath to the jar files containing the `FooBarInterf
 To illustrate this example, we could imagine that our interface is in `foobar-api`, and the class in `foobar-impl`, so we supply these as absolute paths to local jar files. The example shows paths to a local maven repository. 
 
 
-## Applying the UseCase
+## Applying the `UseCase`
 To apply the `UseCase`, we need to use it as an argument to `AstraCore.run()`. This method accepts 2 arguments:
 
 * The `directory` to apply the `UseCase` over.
