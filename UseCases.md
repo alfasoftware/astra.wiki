@@ -1,6 +1,6 @@
 The main API for Astra is `AstraCore.run`, which takes a directory path for Astra to run over, and a `UseCase`, which is a way of bundling a set of operations and related information together.
 
-The examples given in the [Type reference refactor](https://github.com/alfasoftware/astra/wiki/Type-reference-refactor) and [Method invocation refactor](https://github.com/alfasoftware/astra/wiki/Method-invocation-refactor) pages of this Wiki have shown `UseCase`s with just one operation, but it's likely that when we want to perform bigger refactors, we'd want to bundle many of these together.
+The examples given in the [Type reference refactor](https://github.com/alfasoftware/astra/wiki/Type-reference-refactor) and [Method invocation refactor](https://github.com/alfasoftware/astra/wiki/Method-invocation-refactor) pages of this Wiki show `UseCase`s with just one operation, but it's likely that when we want to perform bigger refactors, we'd want to bundle many of these together.
 
 An example would be performing a library upgrade, in which case we might want to refactor all the uses of a given library to an alternative. For example, if we upgraded from an earlier version of _Apache Commons Lang_ to _Apache Commons Lang 3_, we might bundle a number of operations like this with one another:
 
