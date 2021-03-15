@@ -1,6 +1,7 @@
 # Overview
 * [Home][home]
 * [Start with tests!][startwithtests]
+* [Use cases][usecases]
 ## Refactors
 * [Type reference refactor][typereference]
 * [Method invocation refactor][methodinvocation]
@@ -14,3 +15,4 @@
 [methodinvocation]: https://github.com/alfasoftware/astra/wiki/Method-invocation-refactor
 [howitworks]: https://github.com/alfasoftware/astra/wiki/How-does-Astra-work%3F
 [makinglargescalechanges]: https://github.com/alfasoftware/astra/wiki/Making-large-scale-changes
+[usecases]: https://github.com/alfasoftware/astra/wiki/UseCases
