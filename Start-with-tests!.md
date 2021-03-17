@@ -1,14 +1,13 @@
 Tests are always important, but especially so when we're writing code intended to make changes in bulk. With great power comes great responsibility! 
 For this reason, Astra provides a testing framework for its operations.
 
-To use the testing framework, add `astra-core` as a `test-jar` maven dependency:
+To use the testing framework, add `astra-testing` as a `test` scoped maven dependency:
 
 ```xml
     <dependency>
       <groupId>org.alfasoftware</groupId>
-      <artifactId>astra-core</artifactId>
+      <artifactId>astra-testing</artifactId>
       <version>${astra.version}</version>
-      <type>test-jar</type>
       <scope>test</scope>
     </dependency>
 ```
